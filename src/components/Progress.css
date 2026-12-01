@@ -2,6 +2,7 @@
 .progress-page {
   width: 100%;
   padding: 25px;
+  color: inherit;
 }
 
 .progress-page h2 {
@@ -23,18 +24,20 @@
 
 .progress-box {
   background: white;
+  color: #222;
   padding: 30px;
   border-radius: 12px;
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
 }
 
 .progress-box h3 {
+  color: #222;
   font-size: 32px;
   margin-bottom: 15px;
 }
 
 .progress-box p {
-  color: #777;
+  color: #555;
 }
 
 .progress-box.completed {
@@ -47,6 +50,7 @@
 
 .overall-progress {
   background: white;
+  color: #222;
   padding: 35px;
   border-radius: 12px;
   margin-top: 35px;
@@ -54,6 +58,7 @@
 }
 
 .overall-progress h3 {
+  color: #222;
   margin-bottom: 20px;
 }
 
@@ -80,5 +85,5 @@
 
 .overall-progress p {
   margin-top: 20px;
-  color: #777;
+  color: #555;
 }

@@ -596,4 +596,33 @@
 
 .task-actions .edit-btn:active {
   transform: scale(0.96);
+
 }
+
+/* FIX PROGRESS PAGE DARK MODE */
+
+.dark-mode .progress-box,
+.dark-mode .overall-progress {
+  background: #252a3a;
+  color: #f5f5f5;
+  border: 1px solid #383e50;
+}
+
+.dark-mode .progress-box h3,
+.dark-mode .overall-progress h3 {
+  color: #ffffff;
+}
+
+.dark-mode .progress-box p,
+.dark-mode .overall-progress p {
+  color: #b8bdca;
+}
+
+.dark-mode .overall-progress h2 {
+  color: #a99fff;
+}
+
+.dark-mode .progress-track {
+  background: #444b60;
+}
+

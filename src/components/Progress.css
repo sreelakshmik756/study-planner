@@ -1,0 +1,84 @@
+
+.progress-page {
+  width: 100%;
+  padding: 25px;
+}
+
+.progress-page h2 {
+  margin-bottom: 15px;
+}
+
+.progress-page > p {
+  margin-bottom: 35px;
+  color: #777;
+}
+
+.progress-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+  margin-bottom: 40px;
+}
+
+.progress-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.progress-box h3 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.progress-box p {
+  color: #777;
+}
+
+.progress-box.completed {
+  border-left: 5px solid #22a06b;
+}
+
+.progress-box.pending {
+  border-left: 5px solid #f39c12;
+}
+
+.overall-progress {
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  margin-top: 35px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.overall-progress h3 {
+  margin-bottom: 20px;
+}
+
+.overall-progress h2 {
+  margin: 20px 0;
+  color: #6c63ff;
+  font-size: 36px;
+}
+
+.progress-track {
+  height: 14px;
+  background: #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 25px 0;
+}
+
+.progress-indicator {
+  height: 100%;
+  background: #6c63ff;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.overall-progress p {
+  margin-top: 20px;
+  color: #777;
+}

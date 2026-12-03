@@ -98,6 +98,8 @@ function App() {
       <Sidebar
         activePage={activePage}
         onPageChange={setActivePage}
+        darkMode={darkMode}
+        setDarkMode={setDarkMode}
       />
 
       <main className="main-content">

@@ -367,6 +367,9 @@
 }
 
 /* Responsive Design */
+
+/* RESPONSIVE DESIGN */
+
 @media (max-width: 900px) {
   .stats-container {
     grid-template-columns: 1fr 1fr;
@@ -380,11 +383,15 @@
 @media (max-width: 650px) {
   .app-container {
     flex-direction: column;
+    width: 100%;
+    overflow-x: hidden;
   }
 
+  /* Menu at the top */
   .sidebar {
     width: 100%;
     min-height: auto;
+    box-sizing: border-box;
     padding: 15px;
   }
 
@@ -392,40 +399,81 @@
     margin-bottom: 15px;
   }
 
+  .menu-heading {
+    margin-bottom: 10px;
+  }
+
   .sidebar nav {
-    flex-direction: row;
-    overflow-x: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    overflow: visible;
   }
 
   .menu-item {
-    white-space: nowrap;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 8px;
+    white-space: normal;
+    font-size: 13px;
   }
 
   .sidebar-footer {
     display: none;
   }
 
+  /* Light mode button below menu */
+  .theme-button-container {
+    padding: 12px 15px;
+    justify-content: flex-end;
+  }
+
+  /* Dashboard header below menu */
   .header {
-    padding: 18px;
-    flex-wrap: wrap;
+    padding: 18px 15px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .header-left h1 {
+    font-size: 23px;
   }
 
   .header-right {
+    width: 100%;
+    display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
   }
 
+  .header-date {
+    flex: 1 1 190px;
+  }
+
+  .profile {
+    flex: 0 0 auto;
+  }
+
+  /* Dashboard content */
   .dashboard-content {
     padding: 20px 15px;
   }
 
   .stats-container {
     grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
   }
 
   .task-item {
-    align-items: flex-start;
     flex-direction: column;
+    align-items: flex-start;
   }
 }
 

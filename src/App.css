@@ -367,9 +367,6 @@
 }
 
 /* Responsive Design */
-
-/* RESPONSIVE DESIGN */
-
 @media (max-width: 900px) {
   .stats-container {
     grid-template-columns: 1fr 1fr;
@@ -383,15 +380,11 @@
 @media (max-width: 650px) {
   .app-container {
     flex-direction: column;
-    width: 100%;
-    overflow-x: hidden;
   }
 
-  /* Menu at the top */
   .sidebar {
     width: 100%;
     min-height: auto;
-    box-sizing: border-box;
     padding: 15px;
   }
 
@@ -399,81 +392,40 @@
     margin-bottom: 15px;
   }
 
-  .menu-heading {
-    margin-bottom: 10px;
-  }
-
   .sidebar nav {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-    overflow: visible;
+    flex-direction: row;
+    overflow-x: auto;
   }
 
   .menu-item {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 12px 8px;
-    white-space: normal;
-    font-size: 13px;
+    white-space: nowrap;
   }
 
   .sidebar-footer {
     display: none;
   }
 
-  /* Light mode button below menu */
-  .theme-button-container {
-    padding: 12px 15px;
-    justify-content: flex-end;
-  }
-
-  /* Dashboard header below menu */
   .header {
-    padding: 18px 15px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-  }
-
-  .header-left h1 {
-    font-size: 23px;
+    padding: 18px;
+    flex-wrap: wrap;
   }
 
   .header-right {
-    width: 100%;
-    display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 20px;
+    gap: 12px;
   }
 
-  .header-date {
-    flex: 1 1 190px;
-  }
-
-  .profile {
-    flex: 0 0 auto;
-  }
-
-  /* Dashboard content */
   .dashboard-content {
     padding: 20px 15px;
   }
 
   .stats-container {
     grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  .content-grid {
-    grid-template-columns: 1fr;
   }
 
   .task-item {
-    flex-direction: column;
     align-items: flex-start;
+    flex-direction: column;
   }
 }
 
@@ -644,7 +596,6 @@
 
 .task-actions .edit-btn:active {
   transform: scale(0.96);
-
 }
 
 /* FIX PROGRESS PAGE DARK MODE */
@@ -674,3 +625,136 @@
   background: #444b60;
 }
 
+/* MOBILE TOP BAR DESIGN */
+
+.mobile-topbar {
+  display: contents;
+}
+
+.mobile-controls {
+  display: none;
+}
+
+@media (max-width: 650px) {
+
+  /* Hide the old desktop menu */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .mobile-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .sidebar-logo {
+    gap: 6px;
+    margin: 0;
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  .sidebar-logo span {
+    font-size: 25px;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 17px;
+    white-space: nowrap;
+  }
+
+  .mobile-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .mobile-controls select {
+    width: 115px;
+    padding: 11px 6px;
+    border: none;
+    border-radius: 25px;
+    background: #37325f;
+    color: white;
+    font-size: 12px;
+  }
+
+  .mobile-controls .theme-toggle {
+    padding: 11px 10px;
+    border-radius: 25px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .dark-mode .mobile-controls select {
+    background: #37325f;
+    color: white;
+  }
+
+  /* Hide old menu items on mobile */
+  .menu-heading,
+  .sidebar nav,
+  .sidebar-footer {
+    display: none;
+  }
+
+  /* Hide the old theme button */
+  .theme-button-container {
+    display: none;
+  }
+
+  /* Header spacing */
+  .header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 22px 18px;
+  }
+
+  .header-right {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .header-date {
+    flex: 1 1 190px;
+  }
+
+  .profile {
+    flex: 0 0 auto;
+  }
+
+  .dashboard-content {
+    padding: 20px 15px;
+  }
+
+  .stats-container,
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.hamburger-button {
+  display: block;
+  background: #493080;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 15px;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.hamburger-button:hover {
+  background: #5740a0;
+}
